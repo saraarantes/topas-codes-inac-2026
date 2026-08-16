@@ -1,0 +1,221 @@
+###### Definição do Mundo ######
+d:Ge/World/HLX		= 3.0 m
+d:Ge/World/HLY		= 3.0 m
+d:Ge/World/HLZ		= 3.0 m
+b:Ge/World/Invisible	= "True"
+
+
+
+###### Geometria da Caixa ######
+s:Ge/Box/Parent		= "World"
+s:Ge/Box/Type		= "TsBox"
+s:Ge/Box/Material	= "G4_Fe"
+
+d:Ge/Box/HLX		= 60.0 cm
+d:Ge/Box/HLY		= 60.0 cm
+d:Ge/Box/HLZ		= 60.0 cm
+
+d:Ge/Box/TransX		= 0 cm
+d:Ge/Box/TransY		= 0 cm
+d:Ge/Box/TransZ		= 0 cm
+
+s:Ge/Box/Color		= "yellow"
+sc:Ge/Box/DrawingStyle	= "Wireframe"
+
+
+
+###### Geometria do Rejeito ######
+s:Ge/RBox/Parent   		= "Box"
+s:Ge/RBox/Type     		= "TsBox"
+s:Ge/RBox/Material 		= "G4_WATER"
+
+d:Ge/RBox/HLX			= 59.4 cm		# Espessura da caixa de 6 mm
+d:Ge/RBox/HLY			= 25.0 cm		# Altura total de 50 cm
+d:Ge/RBox/HLZ			= 59.4 cm		# Espessura da caixa de 6 mm
+
+d:Ge/RBox/TransX		= 0.0 cm
+d:Ge/RBox/TransY		= -35.0 cm
+d:Ge/RBox/TransZ		= 0.0 cm
+
+s:Ge/RBox/Color			= "brown"
+sc:Ge/RBox/DrawingStyle		= "Solid"
+
+
+
+###### Fonte ######
+s:So/FonteGama/Type			= "Volumetric"
+s:So/FonteGama/Component		= "RBox"
+s:So/FonteGama/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteGama/BeamParticle		= "gamma"
+d:So/FonteGama/BeamEnergy		= 661.7 keV
+
+i:So/FonteGama/NumberOfHistoriesInRun	= 10000000
+sv:So/ActiveSources			= 1 "FonteGama"
+
+
+
+###### Geometria: Detector na Face A ######
+s:Ge/DetectorA/Parent		= "World"
+s:Ge/DetectorA/Type		= "TsBox"
+s:Ge/DetectorA/Material		= "Air"
+
+d:Ge/DetectorA/HLX		= 5 cm
+d:Ge/DetectorA/HLY		= 5 cm
+d:Ge/DetectorA/HLZ		= 5 cm
+
+d:Ge/DetectorA/TransX		= +95 cm
+d:Ge/DetectorA/TransY		= -35 cm
+d:Ge/DetectorA/TransZ		= 0 cm
+
+s:Ge/DetectorA/Color		= "white"
+sc:Ge/DetectorA/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face A ######
+s:Sc/DoseA/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseA/Component				= "DetectorA"
+s:Sc/DoseA/IfComponentHasChildren		= "False"
+
+s:Sc/DoseA/InputFile				= "Muen.dat"
+s:Sc/DoseA/OutputType				= "csv"
+s:Sc/DoseA/OutputFile				= "tle_a"
+s:Sc/DoseA/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseA/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseA/XBins				= 1
+i:Sc/DoseA/YBins				= 1
+i:Sc/DoseA/ZBins				= 1
+
+
+
+###### Geometria: Detector na Face B ######
+s:Ge/DetectorB/Parent		= "World"
+s:Ge/DetectorB/Type		= "TsBox"
+s:Ge/DetectorB/Material		= "Air"
+
+d:Ge/DetectorB/HLX		= 5 cm
+d:Ge/DetectorB/HLY		= 5 cm
+d:Ge/DetectorB/HLZ		= 5 cm
+
+d:Ge/DetectorB/TransX		= 0 cm
+d:Ge/DetectorB/TransY		= -35 cm
+d:Ge/DetectorB/TransZ		= +95 cm
+
+s:Ge/DetectorB/Color		= "white"
+sc:Ge/DetectorB/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face B ######
+s:Sc/DoseB/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseB/Component				= "DetectorB"
+s:Sc/DoseB/IfComponentHasChildren		= "False"
+
+s:Sc/DoseB/InputFile				= "Muen.dat"
+s:Sc/DoseB/OutputType				= "csv"
+s:Sc/DoseB/OutputFile				= "tle_b"
+s:Sc/DoseB/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseB/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseB/XBins				= 1
+i:Sc/DoseB/YBins				= 1
+i:Sc/DoseB/ZBins				= 1
+
+
+
+###### Geometria: Detector na Face C ######
+s:Ge/DetectorC/Parent		= "World"
+s:Ge/DetectorC/Type		= "TsBox"
+s:Ge/DetectorC/Material		= "Air"
+
+d:Ge/DetectorC/HLX		= 5 cm
+d:Ge/DetectorC/HLY		= 5 cm
+d:Ge/DetectorC/HLZ		= 5 cm
+
+d:Ge/DetectorC/TransX		= -95 cm
+d:Ge/DetectorC/TransY		= -35 cm
+d:Ge/DetectorC/TransZ		= 0 cm
+
+s:Ge/DetectorC/Color		= "white"
+sc:Ge/DetectorC/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face C ######
+s:Sc/DoseC/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseC/Component				= "DetectorC"
+s:Sc/DoseC/IfComponentHasChildren		= "False"
+
+s:Sc/DoseC/InputFile				= "Muen.dat"
+s:Sc/DoseC/OutputType				= "csv"
+s:Sc/DoseC/OutputFile				= "tle_c"
+s:Sc/DoseC/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseC/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseC/XBins				= 1
+i:Sc/DoseC/YBins				= 1
+i:Sc/DoseC/ZBins				= 1
+
+
+
+###### Geometria: Detector na Face D ######
+s:Ge/DetectorD/Parent		= "World"
+s:Ge/DetectorD/Type		= "TsBox"
+s:Ge/DetectorD/Material		= "Air"
+
+d:Ge/DetectorD/HLX		= 5 cm
+d:Ge/DetectorD/HLY		= 5 cm
+d:Ge/DetectorD/HLZ		= 5 cm
+
+d:Ge/DetectorD/TransX		= 0 cm
+d:Ge/DetectorD/TransY		= -35 cm
+d:Ge/DetectorD/TransZ		= -95 cm
+
+s:Ge/DetectorD/Color		= "white"
+sc:Ge/DetectorD/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face D ######
+s:Sc/DoseD/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseD/Component				= "DetectorD"
+s:Sc/DoseD/IfComponentHasChildren		= "False"
+
+s:Sc/DoseD/InputFile				= "Muen.dat"
+s:Sc/DoseD/OutputType				= "csv"
+s:Sc/DoseD/OutputFile				= "tle_d"
+s:Sc/DoseD/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseD/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseD/XBins				= 1
+i:Sc/DoseD/YBins				= 1
+i:Sc/DoseD/ZBins				= 1
+
+
+
+###### Visualização ######
+s:Gr/ViewA/Type					= "OpenGL"
+i:Gr/ViewA/WindowSizeX				= 1024
+i:Gr/ViewA/WindowSizeY				= 768
+b:Gr/ViewA/Active				= "False"
+
+d:Gr/ViewA/Theta				= 55 deg
+d:Gr/ViewA/Phi					= 20 deg
+s:Gr/ViewA/Projection				= "Perspective"
+d:Gr/ViewA/PerspectiveAngle			= 30 deg
+
+u:Gr/ViewA/Zoom					= 1.8
+b:Gr/ViewA/HiddenLineRemovalForTrajectories	= "True"
+b:Gr/ViewA/IncludeAxes				= "True"
+
+
+
+###### Comportamento da Simulação ######
+i:Ts/NumberOfThreads				= 0		# Usa todos os núcleos do notebook
+Ts/UseQt					= "False"
+b:Ts/PauseBeforeQuit				= "False"
+
+sv:Ph/Default/Modules				= 2 "g4em-standard_opt4" "g4decay"
+i:Ge/CheckForOverlapsResolution			= 1000	# 1000 pontos são testados na fronteira de cada volume

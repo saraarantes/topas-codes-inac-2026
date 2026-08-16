@@ -1,0 +1,435 @@
+###### Definição do Mundo ######
+d:Ge/World/HLX		= 3.0 m
+d:Ge/World/HLY		= 3.0 m
+d:Ge/World/HLZ		= 3.0 m
+b:Ge/World/Invisible	= "True"
+
+
+
+###### Geometria da Caixa ######
+s:Ge/Box/Parent		= "World"
+s:Ge/Box/Type		= "TsBox"
+s:Ge/Box/Material	= "G4_Fe"
+
+d:Ge/Box/HLX		= 60.0 cm
+d:Ge/Box/HLY		= 60.0 cm
+d:Ge/Box/HLZ		= 60.0 cm
+
+d:Ge/Box/TransX		= 0 cm
+d:Ge/Box/TransY		= 0 cm
+d:Ge/Box/TransZ		= 0 cm
+
+s:Ge/Box/Color		= "yellow"
+sc:Ge/Box/DrawingStyle	= "Wireframe"
+
+
+
+###### Geometria do Rejeito: Face A ######
+s:Ge/RBoxA1/Parent   		= "Box"
+s:Ge/RBoxA1/Type     		= "TsBox"
+s:Ge/RBoxA1/Material 		= "G4_WATER"
+
+d:Ge/RBoxA1/HLX			= 19.4 cm
+d:Ge/RBoxA1/HLY			= 7.5 cm
+d:Ge/RBoxA1/HLZ			= 19.4 cm
+
+d:Ge/RBoxA1/TransX		= +39.4 cm
+d:Ge/RBoxA1/TransY		= -52.5 cm
+d:Ge/RBoxA1/TransZ		= 0 cm
+
+s:Ge/RBoxA1/Color		= "blue"
+sc:Ge/RBoxA1/DrawingStyle	= "Solid"
+
+
+
+###### Geometria do Rejeito: Face B ######
+s:Ge/RBoxB1/Parent   		= "Box"
+s:Ge/RBoxB1/Type     		= "TsBox"
+s:Ge/RBoxB1/Material 		= "G4_WATER"
+
+d:Ge/RBoxB1/HLX			= 19.4 cm
+d:Ge/RBoxB1/HLY			= 24 cm
+d:Ge/RBoxB1/HLZ			= 19.4 cm
+
+d:Ge/RBoxB1/TransX		= 0 cm
+d:Ge/RBoxB1/TransY		= -36 cm
+d:Ge/RBoxB1/TransZ		= +39.4 cm
+
+s:Ge/RBoxB1/Color		= "pink"
+sc:Ge/RBoxB1/DrawingStyle	= "Solid"
+
+
+s:Ge/RBoxB2/Parent   		= "Box"
+s:Ge/RBoxB2/Type     		= "TsBox"
+s:Ge/RBoxB2/Material 		= "G4_WATER"
+
+d:Ge/RBoxB2/HLX			= 19.4 cm
+d:Ge/RBoxB2/HLY			= 19 cm
+d:Ge/RBoxB2/HLZ			= 19.4 cm
+
+d:Ge/RBoxB2/TransX		= 0 cm
+d:Ge/RBoxB2/TransY		= -41 cm
+d:Ge/RBoxB2/TransZ		= 0 cm
+
+s:Ge/RBoxB2/Color		= "maroon"
+sc:Ge/RBoxB2/DrawingStyle	= "Solid"
+
+
+s:Ge/RBoxB3/Parent   		= "Box"
+s:Ge/RBoxB3/Type     		= "TsBox"
+s:Ge/RBoxB3/Material 		= "G4_WATER"
+
+d:Ge/RBoxB3/HLX			= 19.4 cm
+d:Ge/RBoxB3/HLY			= 10 cm
+d:Ge/RBoxB3/HLZ			= 19.4 cm
+
+d:Ge/RBoxB3/TransX		= +39.4 cm
+d:Ge/RBoxB3/TransY		= -50 cm
+d:Ge/RBoxB3/TransZ		= +39.4 cm
+
+s:Ge/RBoxB3/Color		= "red"
+sc:Ge/RBoxB3/DrawingStyle	= "Solid"
+
+
+s:Ge/RBoxB4/Parent   		= "Box"
+s:Ge/RBoxB4/Type     		= "TsBox"
+s:Ge/RBoxB4/Material 		= "G4_WATER"
+
+d:Ge/RBoxB4/HLX			= 19.4 cm
+d:Ge/RBoxB4/HLY			= 15.0 cm
+d:Ge/RBoxB4/HLZ			= 19.4 cm
+
+d:Ge/RBoxB4/TransX		= -39.4 cm
+d:Ge/RBoxB4/TransY		= -45.0 cm
+d:Ge/RBoxB4/TransZ		= +39.4 cm
+
+s:Ge/RBoxB4/Color		= "grey"
+sc:Ge/RBoxB4/DrawingStyle	= "Solid"
+
+
+
+###### Geometria do Rejeito: Face C ######
+s:Ge/RBoxC1/Parent   		= "Box"
+s:Ge/RBoxC1/Type     		= "TsBox"
+s:Ge/RBoxC1/Material 		= "G4_WATER"
+
+d:Ge/RBoxC1/HLX			= 19.4 cm
+d:Ge/RBoxC1/HLY			= 10.0 cm
+d:Ge/RBoxC1/HLZ			= 19.4 cm
+
+d:Ge/RBoxC1/TransX		= -39.4 cm
+d:Ge/RBoxC1/TransY		= -50 cm
+d:Ge/RBoxC1/TransZ		= 0 cm
+
+s:Ge/RBoxC1/Color		= "violet"
+sc:Ge/RBoxC1/DrawingStyle	= "Solid"
+
+
+s:Ge/RBoxC2/Parent   		= "Box"
+s:Ge/RBoxC2/Type     		= "TsBox"
+s:Ge/RBoxC2/Material 		= "G4_WATER"
+
+d:Ge/RBoxC2/HLX			= 19.4 cm
+d:Ge/RBoxC2/HLY			= 5 cm
+d:Ge/RBoxC2/HLZ			= 19.4 cm
+
+d:Ge/RBoxC2/TransX		= -39.4 cm
+d:Ge/RBoxC2/TransY		= -55.0 cm
+d:Ge/RBoxC2/TransZ		= -39.4 cm
+
+s:Ge/RBoxC2/Color		= "green"
+sc:Ge/RBoxC2/DrawingStyle	= "Solid"
+
+
+
+###### Geometria do Rejeito: Face D ######
+s:Ge/RBoxD1/Parent   		= "Box"
+s:Ge/RBoxD1/Type     		= "TsBox"
+s:Ge/RBoxD1/Material 		= "G4_WATER"
+
+d:Ge/RBoxD1/HLX			= 19.4 cm
+d:Ge/RBoxD1/HLY			= 5 cm
+d:Ge/RBoxD1/HLZ			= 19.4 cm
+
+d:Ge/RBoxD1/TransX		= 0 cm
+d:Ge/RBoxD1/TransY		= -55 cm
+d:Ge/RBoxD1/TransZ		= -39.4 cm
+
+s:Ge/RBoxD1/Color		= "brown"
+sc:Ge/RBoxD1/DrawingStyle	= "Solid"
+
+
+s:Ge/RBoxD2/Parent   		= "Box"
+s:Ge/RBoxD2/Type     		= "TsBox"
+s:Ge/RBoxD2/Material 		= "G4_WATER"
+
+d:Ge/RBoxD2/HLX			= 19.4 cm
+d:Ge/RBoxD2/HLY			= 5 cm
+d:Ge/RBoxD2/HLZ			= 19.4 cm
+
+d:Ge/RBoxD2/TransX		= +39.4 cm
+d:Ge/RBoxD2/TransY		= -55 cm
+d:Ge/RBoxD2/TransZ		= -39.4 cm
+
+s:Ge/RBoxD2/Color		= "gray"
+sc:Ge/RBoxD2/DrawingStyle	= "Solid"
+
+
+
+###### Fonte ######
+sv:So/ActiveSources			= 9 "FonteA1" "FonteB1" "FonteB2" "FonteB3" "FonteB4" "FonteC1" "FonteC2" "FonteD1" "FonteD2"
+
+
+###### Fonte: Face A ######
+s:So/FonteA1/Type			= "Volumetric"
+s:So/FonteA1/Component			= "RBoxA1"
+s:So/FonteA1/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteA1/BeamParticle		= "gamma"
+d:So/FonteA1/BeamEnergy			= 661.7 keV
+i:So/FonteA1/NumberOfHistoriesInRun	= 10000000
+
+
+
+###### Fonte: Face B ######
+s:So/FonteB1/Type			= "Volumetric"
+s:So/FonteB1/Component			= "RBoxB1"
+s:So/FonteB1/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteB1/BeamParticle		= "gamma"
+d:So/FonteB1/BeamEnergy			= 661.7 keV
+i:So/FonteB1/NumberOfHistoriesInRun	= 10000000
+
+
+s:So/FonteB2/Type			= "Volumetric"
+s:So/FonteB2/Component			= "RBoxB2"
+s:So/FonteB2/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteB2/BeamParticle		= "gamma"
+d:So/FonteB2/BeamEnergy			= 661.7 keV
+i:So/FonteB2/NumberOfHistoriesInRun	= 10000000
+
+
+s:So/FonteB3/Type			= "Volumetric"
+s:So/FonteB3/Component			= "RBoxB3"
+s:So/FonteB3/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteB3/BeamParticle		= "gamma"
+d:So/FonteB3/BeamEnergy			= 661.7 keV
+i:So/FonteB3/NumberOfHistoriesInRun	= 10000000
+
+
+s:So/FonteB4/Type			= "Volumetric"
+s:So/FonteB4/Component			= "RBoxB4"
+s:So/FonteB4/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteB4/BeamParticle		= "gamma"
+d:So/FonteB4/BeamEnergy			= 661.7 keV
+i:So/FonteB4/NumberOfHistoriesInRun	= 10000000
+
+
+
+###### Fonte: Face C ######
+s:So/FonteC1/Type			= "Volumetric"
+s:So/FonteC1/Component			= "RBoxC1"
+s:So/FonteC1/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteC1/BeamParticle		= "gamma"
+d:So/FonteC1/BeamEnergy			= 661.7 keV
+i:So/FonteC1/NumberOfHistoriesInRun	= 10000000
+
+
+s:So/FonteC2/Type			= "Volumetric"
+s:So/FonteC2/Component			= "RBoxC2"
+s:So/FonteC2/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteC2/BeamParticle		= "gamma"
+d:So/FonteC2/BeamEnergy			= 661.7 keV
+i:So/FonteC2/NumberOfHistoriesInRun	= 10000000
+
+
+
+###### Fonte: Face D ######
+s:So/FonteD1/Type			= "Volumetric"
+s:So/FonteD1/Component			= "RBoxD1"
+s:So/FonteD1/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteD1/BeamParticle		= "gamma"
+d:So/FonteD1/BeamEnergy			= 661.7 keV
+i:So/FonteD1/NumberOfHistoriesInRun	= 10000000
+
+
+s:So/FonteD2/Type			= "Volumetric"
+s:So/FonteD2/Component			= "RBoxD2"
+s:So/FonteD2/ActiveMaterial		= "G4_WATER"
+
+s:So/FonteD2/BeamParticle		= "gamma"
+d:So/FonteD2/BeamEnergy			= 661.7 keV
+i:So/FonteD2/NumberOfHistoriesInRun	= 10000000
+
+
+
+###### Geometria: Detector na Face A ######
+s:Ge/DetectorA/Parent		= "World"
+s:Ge/DetectorA/Type		= "TsBox"
+s:Ge/DetectorA/Material		= "Air"
+
+d:Ge/DetectorA/HLX		= 5 cm
+d:Ge/DetectorA/HLY		= 5 cm
+d:Ge/DetectorA/HLZ		= 5 cm
+
+d:Ge/DetectorA/TransX		= +95 cm
+d:Ge/DetectorA/TransY		= -55 cm
+d:Ge/DetectorA/TransZ		= 0 cm
+
+s:Ge/DetectorA/Color		= "white"
+sc:Ge/DetectorA/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face A ######
+s:Sc/DoseA/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseA/Component				= "DetectorA"
+s:Sc/DoseA/IfComponentHasChildren		= "False"
+
+s:Sc/DoseA/InputFile				= "Muen.dat"
+s:Sc/DoseA/OutputType				= "csv"
+s:Sc/DoseA/OutputFile				= "tle_a"
+s:Sc/DoseA/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseA/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseA/XBins				= 1
+i:Sc/DoseA/YBins				= 1
+i:Sc/DoseA/ZBins				= 1
+
+
+
+###### Geometria: Detector na Face B ######
+s:Ge/DetectorB/Parent		= "World"
+s:Ge/DetectorB/Type		= "TsBox"
+s:Ge/DetectorB/Material		= "Air"
+
+d:Ge/DetectorB/HLX		= 5 cm
+d:Ge/DetectorB/HLY		= 5 cm
+d:Ge/DetectorB/HLZ		= 5 cm
+
+d:Ge/DetectorB/TransX		= 0 cm
+d:Ge/DetectorB/TransY		= -36 cm
+d:Ge/DetectorB/TransZ		= +95 cm
+
+s:Ge/DetectorB/Color		= "white"
+sc:Ge/DetectorB/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face B ######
+s:Sc/DoseB/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseB/Component				= "DetectorB"
+s:Sc/DoseB/IfComponentHasChildren		= "False"
+
+s:Sc/DoseB/InputFile				= "Muen.dat"
+s:Sc/DoseB/OutputType				= "csv"
+s:Sc/DoseB/OutputFile				= "tle_b"
+s:Sc/DoseB/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseB/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseB/XBins				= 1
+i:Sc/DoseB/YBins				= 1
+i:Sc/DoseB/ZBins				= 1
+
+
+
+###### Geometria: Detector na Face C ######
+s:Ge/DetectorC/Parent		= "World"
+s:Ge/DetectorC/Type		= "TsBox"
+s:Ge/DetectorC/Material		= "Air"
+
+d:Ge/DetectorC/HLX		= 5 cm
+d:Ge/DetectorC/HLY		= 5 cm
+d:Ge/DetectorC/HLZ		= 5 cm
+
+d:Ge/DetectorC/TransX		= -95 cm
+d:Ge/DetectorC/TransY		= -55 cm
+d:Ge/DetectorC/TransZ		= 0 cm
+
+s:Ge/DetectorC/Color		= "white"
+sc:Ge/DetectorC/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face C ######
+s:Sc/DoseC/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseC/Component				= "DetectorC"
+s:Sc/DoseC/IfComponentHasChildren		= "False"
+
+s:Sc/DoseC/InputFile				= "Muen.dat"
+s:Sc/DoseC/OutputType				= "csv"
+s:Sc/DoseC/OutputFile				= "tle_c"
+s:Sc/DoseC/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseC/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseC/XBins				= 1
+i:Sc/DoseC/YBins				= 1
+i:Sc/DoseC/ZBins				= 1
+
+
+
+###### Geometria: Detector na Face D ######
+s:Ge/DetectorD/Parent		= "World"
+s:Ge/DetectorD/Type		= "TsBox"
+s:Ge/DetectorD/Material		= "Air"
+
+d:Ge/DetectorD/HLX		= 5 cm
+d:Ge/DetectorD/HLY		= 5 cm
+d:Ge/DetectorD/HLZ		= 5 cm
+
+d:Ge/DetectorD/TransX		= 0 cm
+d:Ge/DetectorD/TransY		= -55 cm
+d:Ge/DetectorD/TransZ		= -95 cm
+
+s:Ge/DetectorD/Color		= "white"
+sc:Ge/DetectorD/DrawingStyle	= "Solid"
+
+
+
+###### Dose na Face D ######
+s:Sc/DoseD/Quantity				= "TrackLengthEstimator"
+s:Sc/DoseD/Component				= "DetectorD"
+s:Sc/DoseD/IfComponentHasChildren		= "False"
+
+s:Sc/DoseD/InputFile				= "Muen.dat"
+s:Sc/DoseD/OutputType				= "csv"
+s:Sc/DoseD/OutputFile				= "tle_d"
+s:Sc/DoseD/IfOutputFileAlreadyExists		= "Overwrite"
+sv:Sc/DoseD/Report				= 4 "Count_in_bin" "Sum" "Mean" "Standard_Deviation"
+
+i:Sc/DoseD/XBins				= 1
+i:Sc/DoseD/YBins				= 1
+i:Sc/DoseD/ZBins				= 1
+
+
+
+###### Visualização ######
+s:Gr/ViewA/Type					= "OpenGL"
+i:Gr/ViewA/WindowSizeX				= 1024
+i:Gr/ViewA/WindowSizeY				= 768
+b:Gr/ViewA/Active				= "False"
+
+d:Gr/ViewA/Theta				= 55 deg
+d:Gr/ViewA/Phi					= 20 deg
+s:Gr/ViewA/Projection				= "Perspective"
+d:Gr/ViewA/PerspectiveAngle			= 30 deg
+
+u:Gr/ViewA/Zoom					= 1.8
+b:Gr/ViewA/HiddenLineRemovalForTrajectories	= "True"
+b:Gr/ViewA/IncludeAxes				= "True"
+
+
+
+###### Comportamento da Simulação ######
+i:Ts/NumberOfThreads				= 0		# Usa todos os núcleos do notebook
+Ts/UseQt					= "False"
+b:Ts/PauseBeforeQuit				= "False"
+
+sv:Ph/Default/Modules				= 2 "g4em-standard_opt4" "g4decay"
+i:Ge/CheckForOverlapsResolution			= 1000
